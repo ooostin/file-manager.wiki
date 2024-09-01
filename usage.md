@@ -68,3 +68,8 @@ filemanager organize me
 ```
 filemanager remove me.pdf
 ```
+
+## Issues
+- Currently, the view file only works for txt files
+- The search command isn't fully functional on Windows machines
+- The share command might fail to discover the IP address you are connected to if you have multiple network configurations on your system
