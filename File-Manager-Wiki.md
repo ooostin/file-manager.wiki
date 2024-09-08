@@ -6,3 +6,6 @@ The File Manager CLI Tool is a command line utility designed for various file op
 
 ## Usage
 [Usage Guide](usage)
+
+## Uninstallation
+[Uninstallation Guide](uninstall)
