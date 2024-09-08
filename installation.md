@@ -17,7 +17,16 @@ chmod +x setUp.sh
 ./setUp.sh
 ```
 ## Installing on Windows
-1. Instruction are not yet available :(
+1. Download the latest [binary file.](https://github.com/aust21/file-manager/releases/download/v1.1.2-beta/filemanager.exe)
+2. Download the [set up script.](https://github.com/aust21/file-manager/blob/main/scripts/windows/setUp.ps1)
+3. Locate the script
+```bash
+cd $Home\Downloads
+```
+4. Run the script
+```bash
+.\setUp.ps1
+```
 
 ## Troubleshooting
 ### For Linux
