@@ -61,6 +61,14 @@ Set-ExecutionPolicy RemoteSigned
 ```bash
 Set-ExecutionPolicy RemoteSigned -Scope Currentuser
 ```
+- Locate the script
+```bash
+cd $Home\Downloads
+```
+- Rerun the script
+```bash
+.\setUp.ps1
+```
 
 
 ### Solution 2:
@@ -69,6 +77,31 @@ Set-ExecutionPolicy RemoteSigned -Scope Currentuser
 - Run the command:
 ```bash
 Set-ExecutionPolicy RemoteSigned
+```
+- Locate the script
+```bash
+cd $Home\Downloads
+```
+- Rerun the script
+```bash
+.\setUp.ps1
+```
+
+### Solution 3:
+hopefully this works :)
+**Open PowerShell as administrator**
+1. Run the command:
+```bash
+Set-ExecutionPolicy Unrestricted -Scope Process
+```
+2. Enter R to run
+3. Locate the script
+```bash
+cd $Home\Downloads
+```
+4. Rerun the script
+```bash
+.\setUp.ps1
 ```
 ## For Developers
 1. Clone or [download](https://github.com/aust21/file-manager/archive/refs/heads/main.zip) the project
