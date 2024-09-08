@@ -11,7 +11,7 @@ rm ~/.local/bin/filemanager
 ```
 
 For Windows
-1. [Download](scripts/windows/uninstall-filemanager.ps1) the uninstall script
+1. [Download](https://github.com/aust21/file-manager/blob/main/scripts/windows/uninstall-filemanager.ps1) the uninstall script
 2. Open the powershell and locate the script
 ```bash
 cd $Home\Downloads
