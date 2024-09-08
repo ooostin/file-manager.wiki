@@ -89,6 +89,7 @@ cd $Home\Downloads
 
 ### Solution 3:
 hopefully this works :)
+
 **Open PowerShell as administrator**
 1. Run the command:
 ```bash
