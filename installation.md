@@ -19,7 +19,7 @@ chmod +x setUp.sh
 ## Installing on Windows
 1. Download the latest [binary file.](https://github.com/aust21/file-manager/releases/download/v1.1.2-beta/filemanager.exe)
 2. Download the [set up script.](https://github.com/aust21/file-manager/blob/main/scripts/windows/setUp.ps1)
-3. Locate the script
+3. Open the PowerShell and Locate the script:
 ```bash
 cd $Home\Downloads
 ```
