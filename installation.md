@@ -20,7 +20,9 @@ chmod +x setUp.sh
 1. Instruction are not yet available :(
 
 ## Troubleshooting
-### No such directory error:
+### For Linux
+
+**No such directory error:**
 If you get this error associated with `.local` folder try:
 1. Creating the directory
 ```
@@ -33,6 +35,32 @@ cd ~/Downloads && ./setUp.sh
 
 If you get this error, cp: cannot stat '/home/name/Downloads/filemanager': No such file or directory, make sure you have downloaded the binary file before running the script.
 
+### For Windows
+**Administration Previlages**
+1. If you faced any errors with privileges, you may need to adjust powershell execution policy to run scripts.
+```bash
+Set-ExecutionPolicy RemoteSigned
+```
+
+2. If you face an additional error that contains Set-ExecutionPolicy: Access to the registry key.....try the following:
+
+
+### Solution 1:
+
+**Open PowerShell without running as administrator**
+- Run the command:
+```bash
+Set-ExecutionPolicy RemoteSigned -Scope Currentuser
+```
+
+
+### Solution 2:
+
+**Open PowerShell as administrator**
+- Run the command:
+```bash
+Set-ExecutionPolicy RemoteSigned
+```
 ## For Developers
 1. Clone or [download](https://github.com/aust21/file-manager/archive/refs/heads/main.zip) the project
 ```
