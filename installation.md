@@ -95,7 +95,6 @@ hopefully this works :)
 ```bash
 Set-ExecutionPolicy Unrestricted -Scope Process
 ```
-2. Enter R to run
 3. Locate the script
 ```bash
 cd $Home\Downloads
@@ -104,6 +103,7 @@ cd $Home\Downloads
 ```bash
 .\setUp.ps1
 ```
+5. Enter R to run
 ## For Developers
 1. Clone or [download](https://github.com/aust21/file-manager/archive/refs/heads/main.zip) the project
 ```
